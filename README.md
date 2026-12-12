@@ -63,10 +63,6 @@ LifeDesk V1 has no login, cloud account, cross-device sync, analytics, ads, paid
 
 `public/_redirects` provides the SPA fallback. Custom domains are optional and may cost money.
 
-## Repository status
-
-Initial implementation scaffold. Run all quality checks and complete the deployment verification before describing a release as production-ready. See `CHANGELOG.md` for the current scope.
-
 ## License
 
 MIT — see [LICENSE](LICENSE).
